@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link  rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="header">
+        <h1>Checkout</h1>
+    </div>
+
+    <div class="steps">
+        <div class="step">
+            <div class="circle">✓</div>
+            Order
+        </div>
+
+        <div class="step active">
+            <div class="circle">2</div>
+            Delivery
+        </div>
+
+        <div class="step">
+            <div class="circle">3</div>
+            Payment
+        </div>
+    </div>
+
+    <div class="grid">
+
+        <div>
+            <div class="card">
+                <h3>Delivery Method</h3>
+
+                <div class="radio">
+                    <input type="radio" checked>
+                    <label>Delivery to your address</label>
+                </div>
+
+                <div class="form-row">
+                    <input type="text" placeholder="Street Address">
+                </div>
+
+                <div class="form-row">
+                    <input type="text" placeholder="City / Town">
+                    <select>
+                        <option>State</option>
+                        <option>Lagos</option>
+                        <option>Abuja</option>
+                        <option>Port Harcourt</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <input type="text" placeholder="Zip Code">
+                    <input type="text" placeholder="Phone Number">
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Delivery Frequency</h3>
+
+                <div class="radio">
+                    <input type="radio" checked>
+                    <label>One-time Delivery</label>
+                </div>
+
+                <div class="form-row">
+                    <input type="date">
+                    <input type="time">
+                    <input type="time">
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Summary</h3>
+
+            <div class="product">
+                <img src="https://i.postimg.cc/PrMYHzP9/download-13-removebg-preview.png" alt="cake image">
+                Red velvet (2kg)
+                <div style="margin-left:auto">$24.00</div>
+            </div>
+
+            <div class="product">
+                <img src="https://i.postimg.cc/wT9Rwy0F/download-14-removebg-preview.png">
+                Chocolate cake (1kg)
+                <div style="margin-left:auto">$14.10</div>
+            </div>
+
+            <hr style="margin:20px 0; border:1px solid #e2e8f0;">
+
+            <div class="summary-line">
+                <span>Subtotal</span>
+                <span>$38.10</span>
+            </div>
+
+            <div class="summary-line">
+                <span>Shipping</span>
+                <span>$8.00</span>
+            </div>
+
+            <div class="summary-line total">
+                <span>Total</span>
+                <span>$46.10</span>
+            </div>
+
+            <button class="btn">Next</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
